@@ -1,0 +1,7 @@
+{
+  "name": "咖啡商城",
+  "description": "精品咖啡B2B/B2C商城，支持用户分组定价与月结支付功能。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
